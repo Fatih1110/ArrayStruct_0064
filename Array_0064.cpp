@@ -37,4 +37,17 @@ int main(){
 
     cout << endl;
     
- 
+    //sisi data dengan pengulangan for
+    for (int i = 0; i <= 4; i++)
+    {
+        cout << "Data Index ke - "<< i <<" : " ;
+        cin >> datamu[i];
+    }
+    
+    cout<<endl;
+    //menam[pilkan datamu dengan pengulangan for
+    for (int i = 0; i <= 4; i++)
+    {
+        cout << "Data ke - "<< i+1 <<" : " << datamu[i] << endl;
+    }
+}
