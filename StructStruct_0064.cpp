@@ -22,4 +22,11 @@ int main()
     cout << "Kota Asal:";
     cin >> mhs.alamat.kota;
     cout << "Umur:";
-   
+    cin >> mhs.umur;
+    cout << endl;
+    //menampilkan isi obyek
+    cout << "Nama : " << mhs.nama<<endl;
+    cout << "Alamat : " << mhs.alamat.data<<endl;
+    cout << "Kota : " << mhs.alamat.kota<<endl;
+    cout << "Umur : " << mhs.umur<<endl;
+}
