@@ -14,4 +14,12 @@ int main()
 {
     //deklarasi obyek dari struct orang
     orang mhs;
+    //isi objek
+    cout << "Nama Mahasiswa:" ;
+    cin >> mhs.nama;
+    cout << "Alamat Asal:";
+    cin >> mhs.alamat.data;
+    cout << "Kota Asal:";
+    cin >> mhs.alamat.kota;
+    cout << "Umur:";
    
